@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ratefluencer AI - Influencer Intelligence & Viral Content Ecosystem</title>
+    <!-- Meta Descriptions and SEO tags -->
+    <meta name="description" content="Ratefluencer AI Hackathon 2026: An immersive AI-powered system for influencer growth predictions, fake follower audits, NLP brand matching, and autonomous viral reel creation.">
+    <meta name="author" content="Antigravity Coding Assistant">
+    <!-- Google Fonts -->
+    <link rel="stylesheet" href="index.css">
+    <!-- Chart.js for data visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div id="app-container">
+    <!-- LEFT SIDEBAR -->
+    <aside id="sidebar">
+        <div class="brand-section">
+            <div class="brand-logo">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+            </div>
+            <div>
+                <h1 class="brand-name">Ratefluencer</h1>
+                <span class="brand-tag">AI Agent</span>
+            </div>
+        </div>
+
+        <ul class="nav-menu">
+            <li class="nav-item active" id="nav-home" onclick="switchTab('home')">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2H6a2 2 0 01-2-2v-4zM14 16a2 2 0 012-2h2a2 2 0 012 2v4a2 2 0 01-2 2h-2a2 2 0 01-2-2v-4z" />
+                </svg>
+                <span>Dashboard Home</span>
+            </li>
+            <li class="nav-item" id="nav-intelligence" onclick="switchTab('intelligence')">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                </svg>
+                <span>Creator Intelligence</span>
+            </li>
+            <li class="nav-item" id="nav-agent" onclick="switchTab('agent')">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>AI Reel Creator</span>
+            </li>
+            <li class="nav-item" id="nav-control" onclick="switchTab('control')">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+                <span>Autopilot Engine</span>
+            </li>
+            <li class="nav-item" id="nav-slides" onclick="switchTab('slides')">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                </svg>
+                <span>Pitch Deck & Arch</span>
+            </li>
+        </ul>
+
+        <div class="sidebar-footer">
+            <div class="agent-status-badge">
+                <div class="status-dot pulsing"></div>
+                <div class="status-info">
+                    <span class="status-title">Agent Core v1.4</span>
+                    <span class="status-desc" id="agent-active-task">Awaiting Command</span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN APP WRAPPER -->
+    <main id="main-content">
+        <!-- TOP NAVBAR -->
+        <header id="top-header">
+            <div class="page-title-section">
+                <span class="page-subtitle" id="global-section-tag">Influencer Hub</span>
+                <h2 class="page-title" id="global-section-title">Ecosystem Control Center</h2>
+            </div>
+            <div class="header-actions">
+                <div class="stats-pill">
+                    <svg style="width:14px;height:14px;color:var(--accent-cyan);" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                    Network Latency: <span id="header-latency">12ms</span>
+                </div>
+                <div class="stats-pill">
+                    Database Nodes: <span>1,420</span>
+                </div>
+                <div class="time-pill">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span id="current-system-time">22:44:05</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- DYNAMIC DASHBOARD CONTAINER -->
+        <div class="content-wrapper">
+
+            <!-- TAB 1: DASHBOARD HOME -->
+            <section class="tab-panel active" id="panel-home">
+                <div class="overview-stats-grid">
+                    <div class="glass-card mini-stat-card">
+                        <div class="stat-header">
+                            Total Influencers Monitored
+                            <svg style="width:16px;height:16px;color:var(--primary);" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                            </svg>
+                        </div>
+                        <div class="stat-value">124.8K</div>
+                        <div class="stat-footer">
+                            <span class="stat-trend-up">↑ +14.2%</span> vs last month
+                        </div>
+                    </div>
+                    <div class="glass-card mini-stat-card">
+                        <div class="stat-header">
+                            Avg Ratefluencer Score
+                            <svg style="width:16px;height:16px;color:var(--secondary);" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                            </svg>
+                        </div>
+                        <div class="stat-value">76.4</div>
+                        <div class="stat-footer">
+                            <span class="stat-trend-up">↑ +2.1%</span> improvement
+                        </div>
+                    </div>
+                    <div class="glass-card mini-stat-card">
+                        <div class="stat-header">
+                            Active Trend Watchers
+                            <svg style="width:16px;height:16px;color:var(--accent-cyan);" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                            </svg>
+                        </div>
+                        <div class="stat-value">1,402</div>
+                        <div class="stat-footer">
+                            <span class="stat-trend-up">99.8%</span> real-time uptime
+                        </div>
+                    </div>
+                    <div class="glass-card mini-stat-card">
+                        <div class="stat-header">
+                            Autopilot Reel Publishes
+                            <svg style="width:16px;height:16px;color:var(--accent-emerald);" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12" />
+                            </svg>
+                        </div>
+                        <div class="stat-value">3,129</div>
+                        <div class="stat-footer">
+                            <span class="stat-trend-up">↑ +45%</span> autonomous growth
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-layout-main">
+                    <!-- LEFT COLUMN: LIVE BROADCAST/FEED -->
+                    <div class="glass-card glow-primary">
+                        <div class="card-title-section">
+                            <div class="card-title-container">
+                                <div class="card-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="card-title">Live Agent Action & Publish Feed</h3>
+                                    <span class="card-desc">Real-time execution log of active brand matches and published viral reels</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="activity-feed-list" id="dashboard-activity-feed">
+                            <!-- Activities will be populated dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: INTERACTIVE VISUALIZER -->
+                    <div class="glass-card glow-secondary">
+                        <div class="card-title-section">
+                            <div class="card-title-container">
+                                <div class="card-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="card-title">Influencer Network Pulse</h3>
+                                    <span class="card-desc">Active crawler network scanning Instagram & TikTok hooks</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="network-globe-container">
+                            <div class="pulse-circle"></div>
+                            <div class="pulse-circle-2"></div>
+                            <div class="network-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                                </svg>
+                            </div>
+                            <div class="network-nodes" id="network-nodes-container">
+                                <!-- Nodes placed dynamically -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 2: CREATOR INTELLIGENCE (TRACK 1) -->
+            <section class="tab-panel" id="panel-intelligence">
+                <div class="influencer-search-container">
+                    <div class="search-input-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                        <input type="text" class="influencer-input" id="search-influencer-id" placeholder="Enter influencer username (e.g. @alex_tech, @growth_gal)...">
+                    </div>
+                    <button class="btn-cyber" id="btn-analyze-influencer" onclick="analyzeInfluencer()">
+                        <svg style="width:20px;height:20px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                        </svg>
+                        Analyze Profile
+                    </button>
+                </div>
+
+                <div class="search-suggestions">
+                    <span>Popular Channels:</span>
+                    <div class="suggestion-chip" onclick="selectSuggestion('@alex_tech')">@alex_tech (AI & Tech)</div>
+                    <div class="suggestion-chip" onclick="selectSuggestion('@growth_gal')">@growth_gal (Startups)</div>
+                    <div class="suggestion-chip" onclick="selectSuggestion('@crypto_ceo')">@crypto_ceo (Finance)</div>
+                    <div class="suggestion-chip" onclick="selectSuggestion('@creators_cove')">@creators_cove (Creator Economy)</div>
+                </div>
+
+                <div class="analytics-dashboard-grid">
+                    <!-- LEFT COLUMN: GAUGE AND AUTHENTICITY -->
+                    <div class="glass-card glow-primary">
+                        <div class="influencer-profile-summary">
+                            <div class="profile-avatar-large">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=256" alt="Influencer Avatar" id="creator-avatar">
+                            </div>
+                            <div class="profile-info-large">
+                                <h3 class="profile-name" id="creator-name">Alex Tech & AI</h3>
+                                <span class="profile-handle" id="creator-handle">@alex_tech</span>
+                                <div class="profile-niche-badges" id="creator-niches">
+                                    <span class="niche-badge">Artificial Intelligence</span>
+                                    <span class="niche-badge">Technology</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="metric-dials-row">
+                            <div class="score-dial-card">
+                                <div class="circular-progress-container">
+                                    <svg width="110" height="110">
+                                        <circle class="svg-circle-bg" cx="55" cy="55" r="46"></circle>
+                                        <circle class="svg-circle-fill" id="ratefluencer-score-ring" cx="55" cy="55" r="46" stroke="url(#indigo-grad)" stroke-dasharray="289" stroke-dashoffset="30"></circle>
+                                        <defs>
+                                            <linearGradient id="indigo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" stop-color="#6366f1" />
+                                                <stop offset="100%" stop-color="#d946ef" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                    <div class="score-text-overlay">
+                                        <span class="score-num" id="ratefluencer-score-val">94</span>
+                                        <span class="score-lbl">Score</span>
+                                    </div>
+                                </div>
+                                <span class="dial-label">Ratefluencer Score™</span>
+                            </div>
+
+                            <div class="score-dial-card">
+                                <div class="circular-progress-container">
+                                    <svg width="110" height="110">
+                                        <circle class="svg-circle-bg" cx="55" cy="55" r="46"></circle>
+                                        <circle class="svg-circle-fill" id="authenticity-score-ring" cx="55" cy="55" r="46" stroke="#06b6d4" stroke-dasharray="289" stroke-dashoffset="10"></circle>
+                                    </svg>
+                                    <div class="score-text-overlay">
+                                        <span class="score-num" id="authenticity-score-val">96</span>
+                                        <span class="score-lbl">Authentic</span>
+                                    </div>
+                                </div>
+                                <span class="dial-label">Audience Quality</span>
+                            </div>
+                        </div>
+
+                        <div class="authenticity-breakdown-card">
+                            <h4 style="font-size:14px;font-weight:700;color:white;margin-bottom:14px;">Ecosystem Authenticity Breakdown</h4>
+                            <div class="breakdown-row">
+                                <div class="breakdown-item">
+                                    <div class="breakdown-header">
+                                        <span class="breakdown-name">Real Followers Ratio</span>
+                                        <span class="breakdown-val" id="val-real-followers">96.8%</span>
+                                    </div>
+                                    <div class="breakdown-bar-bg">
+                                        <div class="breakdown-bar-fill" id="bar-real-followers" style="width:96.8%;background-color:var(--accent-emerald);"></div>
+                                    </div>
+                                </div>
+                                <div class="breakdown-item">
+                                    <div class="breakdown-header">
+                                        <span class="breakdown-name">Engagement Pod Suspicion</span>
+                                        <span class="breakdown-val" id="val-pod-suspicion">2.1%</span>
+                                    </div>
+                                    <div class="breakdown-bar-bg">
+                                        <div class="breakdown-bar-fill" id="bar-pod-suspicion" style="width:2.1%;background-color:var(--accent-cyan);"></div>
+                                    </div>
+                                </div>
+                                <div class="breakdown-item">
+                                    <div class="breakdown-header">
+                                        <span class="breakdown-name">Bot Pattern Spikes</span>
+                                        <span class="breakdown-val" id="val-bot-spikes">1.1%</span>
+                                    </div>
+                                    <div class="breakdown-bar-bg">
+                                        <div class="breakdown-bar-fill" id="bar-bot-spikes" style="width:1.1%;background-color:var(--accent-rose);"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: FUTURE GROWTH & BRAND MATCHES -->
+                    <div class="right-analytics-panel">
+                        <!-- Growth Prediction Canvas -->
+                        <div class="glass-card glow-cyan growth-prediction-card">
+                            <div class="card-title-section">
+                                <div class="card-title-container">
+                                    <div class="card-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="card-title">Growth Projection Engine</h3>
+                                        <span class="card-desc">Historical data vs. Machine Learning predicted 6-month follower growth</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="chart-container-large">
+                                <canvas id="growthForecastChart"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Brand Matching RAG System -->
+                        <div class="glass-card glow-secondary brand-matching-card">
+                            <div class="card-title-section">
+                                <div class="card-title-container">
+                                    <div class="card-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h3 class="card-title">NLP Brand Matchmaker</h3>
+                                        <span class="card-desc">Semantic similarity matching niche contexts with active brand portfolios</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="brand-matches-list" id="brand-matches-container">
+                                <!-- Dynamically populated brand matching cards -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 3: AI VIRAL REEL CREATOR (TRACK 2) -->
+            <section class="tab-panel" id="panel-agent">
+                <div class="agent-creation-layout">
+                    <!-- LEFT COLUMN: TRENDS BOARD -->
+                    <div class="glass-card glow-cyan trends-board-card">
+                        <div class="card-title-section">
+                            <div class="card-title-container">
+                                <div class="card-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="card-title">Real-Time Trending Board</h3>
+                                    <span class="card-desc">Velocity-ranked topics scanned from Reddit, LinkedIn, & Socials</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="filter-pills">
+                            <button class="filter-pill active" onclick="filterTrends('all')">All Niches</button>
+                            <button class="filter-pill" onclick="filterTrends('AI')">AI & Tech</button>
+                            <button class="filter-pill" onclick="filterTrends('startups')">Startups</button>
+                            <button class="filter-pill" onclick="filterTrends('finance')">Finance</button>
+                            <button class="filter-pill" onclick="filterTrends('creator')">Creator Economy</button>
+                        </div>
+
+                        <div class="trends-list-wrapper" id="trending-topics-container">
+                            <!-- Filled dynamically with trends -->
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: INTERACTIVE VIDEO & SCRIPT EDITOR -->
+                    <div class="glass-card glow-primary video-workspace-card">
+                        <div class="card-title-section">
+                            <div class="card-title-container">
+                                <div class="card-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="card-title">AI Video Editing Workspace</h3>
+                                    <span class="card-desc">Synthesize professional voiceovers, visual transitions, and smart captions</span>
+                                </div>
+                            </div>
+                            <span class="brand-tag" id="current-active-trend-badge">Trend: AutoGPT</span>
+                        </div>
+
+                        <div class="workspace-subgrid">
+                            <!-- SCRIPT EDITOR -->
+                            <div class="script-editor-container" id="reel-script-editor">
+                                <!-- Dynamic Script Hooks -->
+                            </div>
+
+                            <!-- PREVIEW CANVAS PLAYER -->
+                            <div class="reel-preview-player-container">
+                                <button class="play-pause-btn-overlay" id="btn-toggle-video" onclick="toggleReelPreview()">
+                                    <svg id="play-svg" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                    </svg>
+                                    <svg id="pause-svg" style="display:none;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 9v6m4-6v6m7-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                    </svg>
+                                </button>
+                                
+                                <div class="phone-aspect-ratio-preview">
+                                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=256" alt="Video frame" class="video-frame-image" id="reel-video-frame">
+                                    <div class="subtitle-overlay" id="reel-subtitle-box">Click PLAY to preview generated Reel</div>
+                                </div>
+
+                                <div class="soundwave-visualizer-container" id="soundwave-visualizer">
+                                    <!-- Dynamic waveform bars -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SOCIAL COPIES AND VIRALITY SCORE -->
+                        <div class="copywriters-virality-subgrid">
+                            <div class="social-tabs-container">
+                                <div class="social-tab-headers">
+                                    <button class="social-tab-header active" id="tab-instagram-btn" onclick="switchSocialTab('instagram')">Instagram Caption</button>
+                                    <button class="social-tab-header" id="tab-linkedin-btn" onclick="switchSocialTab('linkedin')">LinkedIn Post</button>
+                                </div>
+                                <div class="social-tab-content active" id="copywriter-instagram-content">
+                                    <p id="ig-caption-text">Instagram Content Loading...</p>
+                                    <button class="copy-btn-action" onclick="copyContent('ig-caption-text')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 3a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                                        </svg>
+                                    </button>
+                                </div>
+                                <div class="social-tab-content" id="copywriter-linkedin-content">
+                                    <p id="li-post-text">LinkedIn Professional Post Loading...</p>
+                                    <button class="copy-btn-action" onclick="copyContent('li-post-text')">
+                                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 3a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="virality-score-panel">
+                                <span class="virality-score-header">Predicted Virality</span>
+                                <div class="virality-score-value-block">
+                                    <span class="virality-score-large" id="viral-score-num">88</span>
+                                    <span class="virality-score-label" id="viral-score-label">Very High</span>
+                                </div>
+                                <div class="virality-stats-breakdown">
+                                    <div class="virality-stat-item">
+                                        <span>Expected Views</span>
+                                        <span class="virality-stat-val" id="viral-val-views">420.5K</span>
+                                    </div>
+                                    <div class="virality-stat-item">
+                                        <span>Expected Likes</span>
+                                        <span class="virality-stat-val" id="viral-val-likes">28.4K</span>
+                                    </div>
+                                    <div class="virality-stat-item">
+                                        <span>Expected Saves</span>
+                                        <span class="virality-stat-val" id="viral-val-saves">12.1K</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 4: AUTONOMOUS AGENT CONTROL ROOM -->
+            <section class="tab-panel" id="panel-control">
+                <div class="control-room-layout">
+                    <!-- LEFT COLUMN: CONTROLS & STEPS -->
+                    <div class="control-panel-settings">
+                        <div class="glass-card glow-primary autopilot-toggle-container">
+                            <div class="toggle-switch-wrapper">
+                                <div class="toggle-label-group">
+                                    <h3 class="toggle-title">Autonomous Autopilot Mode</h3>
+                                    <span class="toggle-desc">Enable the AI Agent loop to continuously discover trends, generate media, and post simulations</span>
+                                </div>
+                                <label class="switch">
+                                    <input type="checkbox" id="autopilot-toggle" onchange="toggleAutopilotMode()">
+                                    <span class="slider"></span>
+                                </label>
+                            </div>
+
+                            <div class="agent-loop-steps">
+                                <div class="loop-step-item" id="loop-step-1">
+                                    <div class="loop-step-icon">1</div>
+                                    <span>Scrape Social Outlets & Reddit Trends</span>
+                                </div>
+                                <div class="loop-step-item" id="loop-step-2">
+                                    <div class="loop-step-icon">2</div>
+                                    <span>Rank Trends & Select Viral Hook</span>
+                                </div>
+                                <div class="loop-step-item" id="loop-step-3">
+                                    <div class="loop-step-icon">3</div>
+                                    <span>Draft High-Impact Video Script</span>
+                                </div>
+                                <div class="loop-step-item" id="loop-step-4">
+                                    <div class="loop-step-icon">4</div>
+                                    <span>Synthesize Professional Audio Track</span>
+                                </div>
+                                <div class="loop-step-item" id="loop-step-5">
+                                    <div class="loop-step-icon">5</div>
+                                    <span>Construct Video Overlay Subtitles</span>
+                                </div>
+                                <div class="loop-step-item" id="loop-step-6">
+                                    <div class="loop-step-icon">6</div>
+                                    <span>Forecast Virality & Auto-Publish</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="glass-card glow-cyan">
+                            <h4 style="font-size:15px;font-weight:700;color:white;margin-bottom:12px;">Ecosystem Parameters</h4>
+                            <div class="breakdown-row">
+                                <div class="breakdown-item">
+                                    <div class="breakdown-header">
+                                        <span>LLM Model Selection</span>
+                                        <span style="color:var(--accent-cyan);">Claude 3.5 Sonnet</span>
+                                    </div>
+                                </div>
+                                <div class="breakdown-item">
+                                    <div class="breakdown-header">
+                                        <span>TTS Model Selection</span>
+                                        <span style="color:var(--accent-cyan);">ElevenLabs Multilingual v2</span>
+                                    </div>
+                                </div>
+                                <div class="breakdown-item">
+                                    <div class="breakdown-header">
+                                        <span>Target Autopilot Frequency</span>
+                                        <span style="color:var(--accent-cyan);">Every 15 Seconds (Simulated)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT COLUMN: GLOWING TERMINAL CONSOLE -->
+                    <div class="glass-card agent-terminal-card">
+                        <div class="terminal-header-console">
+                            <div class="terminal-dots">
+                                <div class="terminal-dot-ctrl terminal-dot-red"></div>
+                                <div class="terminal-dot-ctrl terminal-dot-yellow"></div>
+                                <div class="terminal-dot-ctrl terminal-dot-green"></div>
+                            </div>
+                            <span class="terminal-title-lbl">RATEFLUENCER_AGENT_TERMINAL ~ BASH</span>
+                            <span style="color:#6b7280;font-size:10px;">PROMPT ACTIVE</span>
+                        </div>
+                        <div class="terminal-logs-screen" id="terminal-log-output">
+                            <div class="log-line"><span class="log-time">[22:43:34]</span> <span class="log-system">[SYSTEM]</span> Ratefluencer AI Agent Core initialized. Listening for command...</div>
+                            <div class="log-line"><span class="log-time">[22:43:35]</span> <span class="log-system">[SYSTEM]</span> Memory vector indices loaded. RAG Brand Similarity matrix active.</div>
+                            <div class="log-line"><span class="log-time">[22:43:35]</span> <span class="log-success">[SUCCESS]</span> Ready to launch autonomous workflows. Flip the toggle switch to begin Autopilot!</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 5: PITCH DECK & ARCHITECTURE -->
+            <section class="tab-panel" id="panel-slides">
+                <div class="presentation-tab-layout">
+                    <!-- INTERACTIVE PRESENTATION SLIDE -->
+                    <div class="interactive-slide-container" id="pitch-slide-container">
+                        <div class="slide-content-area">
+                            <span class="slide-header-num" id="slide-num-indicator">Slide 1 of 6</span>
+                            <h2 class="slide-main-title" id="slide-title-text">Ratefluencer AI: The Future of Influence</h2>
+                            <div class="slide-bullets" id="slide-bullets-container">
+                                <!-- Slides content will dynamically inject here -->
+                            </div>
+                        </div>
+                        
+                        <div class="slide-controls-footer">
+                            <div class="slide-progress-dots" id="slide-progress-dots-container">
+                                <!-- Dots filled dynamically -->
+                            </div>
+                            <div class="slide-nav-buttons">
+                                <button class="btn-slide-nav" onclick="prevSlide()">
+                                    <svg style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7" />
+                                    </svg>
+                                </button>
+                                <button class="btn-slide-nav" onclick="nextSlide()">
+                                    <svg style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 5l7 7-7 7" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ARCHITECTURE DIAGRAM SECTION -->
+                    <div class="glass-card glow-cyan">
+                        <div class="card-title-section">
+                            <div class="card-title-container">
+                                <div class="card-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="card-title">Interactive System & Agent Workflows</h3>
+                                    <span class="card-desc">Visual flow chart representing the technical data-ingestion, scoring model, and autonomous rendering</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="arch-diagram-flow-container">
+                            <!-- LAYER 1: DATA SOURCES -->
+                            <div class="arch-layer-row">
+                                <div class="arch-node-box">
+                                    <div class="arch-node-icon">
+                                        <svg style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
+                                        </svg>
+                                    </div>
+                                    <span class="arch-node-title">Web & API Scrapers</span>
+                                    <span class="arch-node-desc">Reddit, YouTube, Instagram hooks, TikTok views</span>
+                                </div>
+                                <div class="arch-node-box">
+                                    <div class="arch-node-icon">
+                                        <svg style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                                        </svg>
+                                    </div>
+                                    <span class="arch-node-title">Audience Audit</span>
+                                    <span class="arch-node-desc">Profile stats, posting rate, metadata profiles</span>
+                                </div>
+                            </div>
+
+                            <div class="flow-connector-down"></div>
+
+                            <!-- LAYER 2: MACHINE LEARNING & AGENT PROCESSING -->
+                            <div class="arch-layer-row">
+                                <div class="arch-node-box special">
+                                    <div class="arch-node-icon">
+                                        <svg style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 9.172V5L8 4z" />
+                                        </svg>
+                                    </div>
+                                    <span class="arch-node-title">ML Scoring Models</span>
+                                    <span class="arch-node-desc">Random Forest Growth prediction & authenticity filters</span>
+                                </div>
+                                <div class="arch-node-box special">
+                                    <div class="arch-node-icon">
+                                        <svg style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                                        </svg>
+                                    </div>
+                                    <span class="arch-node-title">NLP Semantic Search</span>
+                                    <span class="arch-node-desc">RAG vector similarity linking creator context to brands</span>
+                                </div>
+                                <div class="arch-node-box special">
+                                    <div class="arch-node-icon">
+                                        <svg style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                        </svg>
+                                    </div>
+                                    <span class="arch-node-title">Autonomous Reel Engine</span>
+                                    <span class="arch-node-desc">Dynamic Hook & scriptwriting with ElevenLabs TTS generation</span>
+                                </div>
+                            </div>
+
+                            <div class="flow-connector-down"></div>
+
+                            <!-- LAYER 3: OUTPUT LAYER -->
+                            <div class="arch-layer-row">
+                                <div class="arch-node-box">
+                                    <div class="arch-node-icon">
+                                        <svg style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                                        </svg>
+                                    </div>
+                                    <span class="arch-node-title">Creator Dashboard</span>
+                                    <span class="arch-node-desc">Interactive growth stats & brand-match contracts</span>
+                                </div>
+                                <div class="arch-node-box">
+                                    <div class="arch-node-icon">
+                                        <svg style="width:16px;height:16px;" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z" />
+                                        </svg>
+                                    </div>
+                                    <span class="arch-node-title">Auto Social Publisher</span>
+                                    <span class="arch-node-desc">Ready-to-post LinkedIn copies, Instagram captions, & audio Reels</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</div>
+
+<!-- Link logic core -->
+<script src="app.js"></script>
+</body>
+</html>
